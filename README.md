@@ -18,6 +18,8 @@ local giorgio = {
 
 **Building:** [Session Atlas](https://github.com/Giorgiod91/session-atlas), my Claude Code sessions as a Neovim-style desktop app
 
+**Also:** [Study Assistant](https://github.com/Giorgiod91/study-assistant), chat with your lecture PDFs (RAG with ChromaDB, sentence-transformers and Claude, FastAPI + Next.js)
+
 ![Session Atlas](https://raw.githubusercontent.com/Giorgiod91/session-atlas/main/docs/screenshots/dashboard.png)
 
 Open to junior roles from summer 2027 · [Portfolio](https://www.giorgiodettmar.com) · [LinkedIn](https://www.linkedin.com/in/giorgio-dettmar-4838b7250)
